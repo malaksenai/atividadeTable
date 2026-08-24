@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Aula Formulário</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+</head>
+
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h1>Cadastro de Cliente</h1>
+    
+    <table border="1">
+  <tr>
+    <td colspan="3">
+        Cadastro de Funcionário
+    </td>
+  </tr>
+
+  <tr>
+    <td><label for="name">Nome completo</label></td>
+    <td><input type="text" maxlength="100" minlength="3" placeholder="Digite seu nome completo"></td>
+  </tr>
+
+  <tr>
+    <td><label for="cpf">CPF</label></td>
+    <td><input type="text"placeholder="Digite seu CPF" required></td>
+  </tr>
+  
+  <tr>
+    <td><label for="email">Email</label></td>
+    <td><input type="email" minlength="3" maxlength="100" placeholder="Digite seu email" required></td>
+  </tr>
+  
+  <tr>
+    <td><label for="telefone">Telefone</label></td>
+    <td><input type="tel"placeholder="Digite seu telefone" required></td>
+  </tr>
+
+  <tr>
+    <td><label for="dataNasc">Data de Nascimento</label></td>
+    <td><input type="date"></td>
+  </tr>
+  
+  <tr>
+    <td><label for="cargo">Cargo</label></td>
+    <td><input type="text" placeholder="Digite seu cargo"></td>
+  </tr>
+  
+  <tr>
+    <td><label for="salario">Salário</label></td>
+    <td><input type="number" type="text" min="1621" placeholder="Digite seu salário"></td>
+  </tr>
+
+  <tr>
+    <td><label for="setor">Setor</label></td>
+    <td>
+        <select name="setor" id="setor" required>
+            <option value="">Selecione</option>
+            <option value="ds">RH</option>
+            <option value="al">TI</option>
+            <option value="inst">Vendas</option>
+            <option value="inst">Financeiro</option>
+        </select>
+    </td>
+</tr>
+  
+<tr>
+    <td><label for="">Turno</label></td>
+    <td>
+        <input type="radio" id="manha" nome="manha">
+        <label for="radio">Manhã</label>
+        <input type="radio" id="tarde" nome="tarde">
+        <label for="radio">Tarde</label>
+        <input type="radio" id="noite" nome="noite">
+        <label for="radio">Noite</label>
+    </td>
+
+    <tr>
+        <td><label for="termos">Conhecimentos | Tecnologias</label></td>
+        <td>
+        <input type="checkbox">HTML
+        <input type="checkbox">CSS
+        <input type="checkbox">JavaScript
+        <input type="checkbox">Python
+    </td>
+    </tr>
+
+    <tr>
+        <td><label for="text">Observações</label></td>
+        <td><textarea name="observacoes"
+            id="observacoes" 
+            rows="5" 
+            cols="40"
+            >
+        </textarea></td>
+    </tr>
+
+    <tr>
+        <td><label for="termos">Termos</label></td>
+        <td><input type="checkbox" required>Aceito os termos</td>
+    </tr>
+
+    <tr>
+        <td colspan="3">
+            <button type="submit">Cadastrar</button>
+            <button type="reset">Limpar</button>
+        </td>
+    </tr>
+
+    
+    
+
+  </tr>
+
+</table>
+    
+    </form>
+    </body>
+</html>
